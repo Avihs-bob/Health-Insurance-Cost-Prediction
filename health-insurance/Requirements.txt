@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+sklearn==0.0
+django
+xgboost
+
+# python version 3.10.0
